@@ -1,5 +1,5 @@
 {
-  "name": "數感小島 2.4",
+  "name": "數感小島 3.0",
   "short_name": "數感小島",
   "id": "./",
   "start_url": "./",
@@ -23,5 +23,5 @@
       "purpose": "any maskable"
     }
   ],
-  "description": "幼兒數感探險，六種卡通圖案、十格盒、金幣獎勵、中文語音"
+  "description": "點數、十格盒、手寫比較、加減法、數學沙盒"
 }
