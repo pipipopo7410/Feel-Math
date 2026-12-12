@@ -437,7 +437,7 @@ window.addEventListener('pointercancel',()=>{if(drag){drag.ghost?.remove();drag=
 window.addEventListener('offline',()=>{render();});window.addEventListener('online',()=>{render();});
 window.__numberSenseCheck={peek:()=>({mode,level,q,wrong,hints,done}),start:(m,l)=>{if(l)level=l;start(m);},check,progress:()=>history};
 render();storageInit();
-if('serviceWorker' in navigator&&location.protocol.startsWith('http')){navigator.serviceWorker.register('./sw.js').then(async()=>{try{await navigator.serviceWorker.ready;const c=await caches.open('number-island-cache-v33');offlineReady=(await Promise.all(['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'].map(p=>c.match(p)))).every(Boolean);render();}catch(e){}}).catch(()=>{});}
+if('serviceWorker' in navigator&&location.protocol.startsWith('http')){navigator.serviceWorker.register('./sw.js').then(async()=>{try{await navigator.serviceWorker.ready;const c=await caches.open('number-island-cache-v34');offlineReady=(await Promise.all(['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'].map(p=>c.match(p)))).every(Boolean);render();}catch(e){}}).catch(()=>{});}
 })();
 </script>
 </body>
