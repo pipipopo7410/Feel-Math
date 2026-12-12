@@ -1,4 +1,4 @@
-const CACHE='number-island-cache-v36';const CORE=['./','./index.html','./legacy.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='number-island-cache-v37';const CORE=['./','./index.html','./legacy.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const scope=new URL(self.registration.scope);const abs=p=>new URL(p,scope).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await Promise.all(CORE.map(async p=>{const req=new Request(abs(p),{cache:'reload'});const res=await fetch(req);if(!res.ok)throw new Error(p);await c.put(abs(p),res)}));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{await self.clients.claim();const keys=await caches.keys();await Promise.all(keys.filter(k=>/^number-island-cache-v\d+$/.test(k)&&k!==CACHE).map(k=>caches.delete(k)));const clients=await self.clients.matchAll({type:'window',includeUncontrolled:true});for(const c of clients)if(c.url.startsWith(scope.href))c.postMessage({type:'FM_UPDATED'})})()));
