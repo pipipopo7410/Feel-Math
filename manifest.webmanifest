@@ -1,11 +1,11 @@
 {
-  "name": "數感小島 3.0",
+  "name": "數感小島 3.1",
   "short_name": "數感小島",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "landscape",
+  "orientation": "any",
   "background_color": "#fff9ed",
   "theme_color": "#fff9ed",
   "lang": "zh-Hant",
